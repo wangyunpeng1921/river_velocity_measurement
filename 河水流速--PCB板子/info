@@ -1,0 +1,241 @@
+{
+  "uuid": "5e7946b60b889faf1de231d05e02be17",
+  "path": "Offline/%E6%B2%B3%E6%B0%B4%E6%B5%81%E9%80%9F",
+  "name": "河水流速",
+  "content": "",
+  "created_at": "2023-05-21 20:48:51",
+  "updated_at": "2023-07-13 15:30:05",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "60c25f06b42afd0c4e25702d3cd8d802",
+      "title": "Sheet_1",
+      "description": "",
+      "docType": "1",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "8c74bd662f264a35b611f4b768a43e7e": 1,
+        "b2a0b134445b41328388200a6421b674": 1,
+        "3060af5cbfd54c43be2d211f475cab18": 1,
+        "b748c9597957c20e30840020c699c4a2": 1,
+        "2f5c8276f8d64010877a8d3bb97697b8": 1,
+        "3ec77201bbcd4ecd8722658d581a4e60": 3,
+        "e3eab123787c441b897fcce25e4fe427": 1,
+        "a052559478a14ee2b9e3514bee4ff72d": 2
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "esp8266-6脚",
+          1,
+          "HDR-F-2.54_1X6",
+          "H1",
+          {
+            "BOM_Supplier Part": "C40877",
+            "BOM_Supplier": "LCSC",
+            "BOM_Manufacturer": "",
+            "BOM_Manufacturer Part": "",
+            "puuid": "e86d43893d914130bd34765c00ed5f63",
+            "uuid": "2f5c8276f8d64010877a8d3bb97697b8"
+          }
+        ],
+        [
+          "LED—1",
+          1,
+          "HDR-F-2.54_1X2",
+          "H2",
+          {
+            "BOM_Supplier Part": "C49661",
+            "BOM_Supplier": "LCSC",
+            "BOM_Manufacturer": "",
+            "BOM_Manufacturer Part": "",
+            "puuid": "36b1306a115341f4b4d9407fb34974e0",
+            "uuid": "3ec77201bbcd4ecd8722658d581a4e60"
+          }
+        ],
+        [
+          "LED-2",
+          1,
+          "HDR-F-2.54_1X2",
+          "H3",
+          {
+            "BOM_Supplier Part": "C49661",
+            "BOM_Supplier": "LCSC",
+            "BOM_Manufacturer": "",
+            "BOM_Manufacturer Part": "",
+            "puuid": "36b1306a115341f4b4d9407fb34974e0",
+            "uuid": "3ec77201bbcd4ecd8722658d581a4e60"
+          }
+        ],
+        [
+          "LED-3",
+          1,
+          "HDR-F-2.54_1X2",
+          "H4",
+          {
+            "BOM_Supplier Part": "C49661",
+            "BOM_Supplier": "LCSC",
+            "BOM_Manufacturer": "",
+            "BOM_Manufacturer Part": "",
+            "puuid": "36b1306a115341f4b4d9407fb34974e0",
+            "uuid": "3ec77201bbcd4ecd8722658d581a4e60"
+          }
+        ],
+        [
+          "HDR-M-2.54_1x5",
+          2,
+          "HDR-M-2.54_1X5",
+          "J1,J2",
+          {
+            "BOM_Supplier Part": "C358687",
+            "BOM_Supplier": "LCSC",
+            "BOM_Manufacturer": "",
+            "BOM_Manufacturer Part": "",
+            "puuid": "108969f8d9834a9ea23bcec2d43a66e4",
+            "uuid": "a052559478a14ee2b9e3514bee4ff72d"
+          }
+        ],
+        [
+          "0.96OLED_4P",
+          1,
+          "0.96OLED_4P",
+          "OLED1",
+          {
+            "BOM_Supplier": "LCSC",
+            "BOM_Supplier Part": "C9900004566",
+            "BOM_Manufacturer": "null",
+            "BOM_Manufacturer Part": "0.96OLED_4P_MODULE_JX",
+            "BOM_JLCPCB Part Class": "Extended Part",
+            "puuid": "88b7b62f56d14ce0a65d98c420c09d52",
+            "uuid": "b2a0b134445b41328388200a6421b674"
+          }
+        ],
+        [
+          "esp8266-8脚",
+          1,
+          "IDC-TH_8P-P2.54-V-R2-C4-S2.54",
+          "P1",
+          {
+            "BOM_Supplier": "LCSC",
+            "BOM_Manufacturer": "BOOMELE",
+            "BOM_Manufacturer Part": "IDC Box 2X4 2.54MM",
+            "BOM_Supplier Part": "C9135",
+            "puuid": "7ceb41e9f586431dab7915fe4bf8eef6",
+            "uuid": "b748c9597957c20e30840020c699c4a2"
+          }
+        ],
+        [
+          "流速传感器",
+          1,
+          "CONN-TH_3P-P5.00",
+          "P2",
+          {
+            "BOM_Supplier Part": "",
+            "BOM_Supplier": "LCSC",
+            "BOM_Manufacturer": "",
+            "BOM_Manufacturer Part": "",
+            "puuid": "b786b51938fe4f1f9bc9380870cc425c",
+            "uuid": "e3eab123787c441b897fcce25e4fe427"
+          }
+        ],
+        [
+          "STM32F103C8T6最小系统板",
+          1,
+          "STM32F103C8T6最小系统板",
+          "U1",
+          {
+            "BOM_Supplier Part": "C8734",
+            "BOM_Supplier": "",
+            "BOM_Manufacturer": "无",
+            "BOM_Manufacturer Part": "STM32F103C8T6最小系统模块",
+            "puuid": "05314253e8c94f0aaa9082ee45ff6016",
+            "uuid": "3060af5cbfd54c43be2d211f475cab18"
+          }
+        ],
+        [
+          "DS3231有源时钟",
+          1,
+          "DS3231",
+          "U2",
+          {
+            "BOM_Manufacturer": "",
+            "BOM_Manufacturer Part": "",
+            "BOM_Supplier Part": "",
+            "BOM_Supplier": "",
+            "puuid": "7cbcb4720efc4ea59a3315060a4a31a2",
+            "uuid": "8c74bd662f264a35b611f4b768a43e7e"
+          }
+        ]
+      ],
+      "updateTime": 1685623891,
+      "createTime": 1684673332,
+      "histories": [],
+      "created_at": "2023-05-21 20:48:52",
+      "updated_at": "2023-06-01 20:51:31"
+    },
+    {
+      "uuid": "49ee79d523ff76742336d04efb177d45",
+      "puuid": "5e7946b60b889faf1de231d05e02be17",
+      "title": "PCB_河水流速",
+      "filename": "PCB_河水流速.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "e86d43893d914130bd34765c00ed5f63": 1,
+        "36b1306a115341f4b4d9407fb34974e0": 3,
+        "88b7b62f56d14ce0a65d98c420c09d52": 1,
+        "7ceb41e9f586431dab7915fe4bf8eef6": 1,
+        "05314253e8c94f0aaa9082ee45ff6016": 1,
+        "7cbcb4720efc4ea59a3315060a4a31a2": 1,
+        "b786b51938fe4f1f9bc9380870cc425c": 1,
+        "108969f8d9834a9ea23bcec2d43a66e4": 2
+      },
+      "BOM": [],
+      "updateTime": 1685164811,
+      "createTime": 1685108242,
+      "histories": [],
+      "created_at": "2023-05-26 21:37:22",
+      "updated_at": "2023-05-27 13:20:11"
+    },
+    {
+      "uuid": "8159119675cb7054502f70fb49a09486",
+      "puuid": "5e7946b60b889faf1de231d05e02be17",
+      "title": "PCB_河水流速_2",
+      "filename": "PCB_河水流速_2.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "e86d43893d914130bd34765c00ed5f63": 1,
+        "36b1306a115341f4b4d9407fb34974e0": 3,
+        "108969f8d9834a9ea23bcec2d43a66e4": 2,
+        "88b7b62f56d14ce0a65d98c420c09d52": 1,
+        "7ceb41e9f586431dab7915fe4bf8eef6": 1,
+        "b786b51938fe4f1f9bc9380870cc425c": 1,
+        "05314253e8c94f0aaa9082ee45ff6016": 1,
+        "7cbcb4720efc4ea59a3315060a4a31a2": 1
+      },
+      "BOM": [],
+      "updateTime": 1687141978,
+      "createTime": 1685623924,
+      "histories": [],
+      "created_at": "2023-06-01 20:52:04",
+      "updated_at": "2023-06-19 10:32:58"
+    }
+  ],
+  "sort": [],
+  "title": "河水流速",
+  "foldername": "河水流速",
+  "schfilename": "河水流速.json",
+  "schfilemtime": 1685623891382
+}
